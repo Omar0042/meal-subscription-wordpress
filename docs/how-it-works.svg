@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 316" width="900" height="316" role="img" aria-labelledby="t d" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">How the site works: calculate, subscribe, track</title>
+<desc id="d">Three steps. Calculate: a daily target of 2,174 kcal split into 299 g carbohydrates, 109 g protein and 60 g fat. Subscribe: a payment opens the site for 30 days. Track: meals picked through the day add up, here 964 of 2,174 kcal, and reset at midnight.</desc>
+<style>
+  :root{--surface:#ffffff;--panel:#f5f6f7;--line:#e3e5e8;--ink:#191919;--ink2:#666666;--accent:#257de0;--accent-soft:#e6f0fc;--ctx:#8c8c8c;--arrow:#9aa0a6}
+  @media (prefers-color-scheme: dark){:root{--surface:#191919;--panel:#242424;--line:#353535;--ink:#efefef;--ink2:#9c9c9c;--accent:#338ced;--accent-soft:#1c2f47;--ctx:#7d7d7d;--arrow:#707070}}
+  .bg{fill:var(--surface);stroke:var(--line);stroke-width:1}
+  .t{fill:var(--ink)} .s{fill:var(--ink2)}
+  .h{font-size:14px;font-weight:600} .lane{font-size:11px;font-weight:600;letter-spacing:.08em}
+  .chip{fill:var(--panel);stroke:var(--line);stroke-width:1}
+  .chipk{fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.25}
+  .ct{font-size:13px;font-weight:600;text-anchor:middle} .d{font-size:11.5px;text-anchor:middle}
+  .grid{stroke:var(--line);stroke-width:1} .arrow{stroke:var(--arrow);stroke-width:1.5;fill:none}
+  .ah{fill:var(--arrow)} .acc{fill:var(--accent)} .ctx{fill:var(--ctx)} .ring{stroke:var(--surface);stroke-width:2}
+  .lab{font-size:12px;text-anchor:end} .labk{font-size:12px;font-weight:600;text-anchor:end}
+  .val{font-size:11.5px;font-weight:600} .tick{font-size:11px;text-anchor:middle} .leg{font-size:11.5px}
+  .big{font-size:25px;font-weight:600} .cap{font-size:11.5px}
+
+  :root{--c1:#257de0;--c2:#f47230;--c3:#00b894}
+  @media (prefers-color-scheme: dark){:root{--c1:#338ced;--c2:#e76624;--c3:#00a888}}
+  .card{fill:var(--panel);stroke:var(--line);stroke-width:1} .stepn{font-size:12px;font-weight:700;fill:var(--surface);text-anchor:middle}
+  .st{font-size:15px;font-weight:600;fill:var(--ink)} .l{font-size:12.5px;fill:var(--ink2)} .v{font-size:13px;font-weight:600;fill:var(--ink)}
+  .num{font-size:44px;font-weight:700;fill:var(--ink);letter-spacing:-.01em} .mid{text-anchor:middle} .end{text-anchor:end}
+  .c1{fill:var(--c1)} .c2{fill:var(--c2)} .c3{fill:var(--c3)} .soft{fill:var(--accent-soft)} .track{fill:var(--line)}
+  .at{fill:var(--accent)} .pill{fill:var(--surface);stroke:var(--line);stroke-width:1}
+</style>
+<rect class="card" x="24" y="24" width="268" height="268" rx="14"/><circle class="acc" cx="58" cy="60" r="12"/><text class="stepn" x="58" y="64.5">1</text><text class="st" x="80" y="65">Calculate</text>
+<text class="num" x="48" y="142">2,174</text><text class="l" x="48" y="166">kcal a day, from five answers</text>
+<path class="c1" d="M55 190h112.00000000000001v14h-112.00000000000001a7 7 0 0 1 0 -14z"/><path class="c2" d="M169.0 190h42.0v14h-42.0z"/><path class="c3" d="M213.0 190h48.0a7 7 0 0 1 0 14h-48.0z"/>
+<circle class="c1" cx="54" cy="228" r="4.5"/><text class="l" x="68" y="232">Carbs</text><text class="v end" x="268" y="232">299 g</text>
+<circle class="c2" cx="54" cy="250" r="4.5"/><text class="l" x="68" y="254">Protein</text><text class="v end" x="268" y="254">109 g</text>
+<circle class="c3" cx="54" cy="272" r="4.5"/><text class="l" x="68" y="276">Fat</text><text class="v end" x="268" y="276">60 g</text>
+<rect class="card" x="316" y="24" width="268" height="268" rx="14"/><circle class="acc" cx="350" cy="60" r="12"/><text class="stepn" x="350" y="64.5">2</text><text class="st" x="372" y="65">Subscribe</text>
+<text class="num" x="340" y="142">30</text><text class="l" x="340" y="166">days of access per payment</text>
+<rect class="soft" x="340.0" y="190" width="220.0" height="14" rx="7.0"/><circle class="acc" cx="347" cy="197" r="7"/><circle class="track" cx="553" cy="197" r="7"/>
+<text class="l" x="340" y="232">Payment</text><text class="l end" x="560" y="232">Expires</text>
+<text class="v" x="340" y="276">Renewing starts 30 more</text>
+<rect class="card" x="608" y="24" width="268" height="268" rx="14"/><circle class="acc" cx="642" cy="60" r="12"/><text class="stepn" x="642" y="64.5">3</text><text class="st" x="664" y="65">Track</text>
+<text class="num" x="632" y="142">964</text><text class="l" x="632" y="166">of 2,174 kcal eaten so far today</text>
+<rect class="track" x="632.0" y="190" width="220.0" height="14" rx="7.0"/><rect class="acc" x="632.0" y="190" width="97.6" height="14" rx="7.0"/>
+<text class="l" x="632" y="232">Breakfast</text><text class="v end" x="852" y="232">+130</text>
+<text class="l" x="632" y="254">Lunch</text><text class="v end" x="852" y="254">+412</text>
+<text class="l" x="632" y="276">Dinner</text><text class="v end" x="852" y="276">+422</text>
+</svg>
